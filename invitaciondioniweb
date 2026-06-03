@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta de Invitación</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+    font-family:'Inter', sans-serif;
+}
+
+.carta{
+    width:420px;
+    background:white;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+h1{
+    font-family:'Playfair Display', serif;
+    color:#c2185b;
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.linea{
+    width:70px;
+    height:2px;
+    background:#c2185b;
+    margin:10px auto 20px;
+    border-radius:10px;
+}
+
+.nombre{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:15px;
+    color:#333;
+}
+
+.info{
+    text-align:left;
+    font-size:15px;
+    line-height:2;
+    color:#444;
+    background:#fff5f8;
+    padding:15px;
+    border-radius:12px;
+    border:1px solid #ffd1dc;
+}
+
+.mensaje{
+    margin-top:20px;
+    font-size:15px;
+    color:#555;
+    line-height:1.6;
+}
+
+footer{
+    margin-top:25px;
+    font-size:13px;
+    color:#c2185b;
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+    <h1>🎉 Invitación de Cumpleaños 🎉</h1>
+
+    <div class="linea"></div>
+
+    <div class="nombre">
+        Dioni Margarita Tornez Hernández
+    </div>
+
+    <div class="info">
+        📅 <strong>Fecha:</strong> 20 de Junio 2026<br>
+        📆 <strong>Día:</strong> Sábado<br>
+        ⏰ <strong>Hora:</strong> 7:00 PM<br>
+        📍 <strong>Lugar:</strong> Salón Jardín México
+        📧<strong>contacto:</strong>tornezhernandezd25@gmail.com
+    </div>
+
+    <div class="mensaje">
+        Estás cordialmente invitado(a) a celebrar el cumpleaños de<br>
+        <strong>Dioni Margarita Tornez Hernández</strong>.<br><br>
+        ¡Esperamos contar con tu presencia en este día especial!
+    </div>
+
+    <footer>
+        Bienvenidos todos los invitados 🎂
+    </footer>
+
+</div>
+
+</body>
+</html>
